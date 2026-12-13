@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Veritabani semasini hazirla",
+    "description": "Gorev ve kullanici tablolarinin taslagi cikarilacak",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-01T09:15:00.000Z",
+    "updatedAt": "2026-12-03T14:20:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Backend endpointlerini yaz",
+    "description": "CRUD uclari ve routing yapisi kurulacak",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "ayse",
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-05T11:45:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Postman testlerini hazirla",
+    "description": "Tum uclar icin ekran goruntusu alinacak",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "musa",
+    "createdAt": "2026-12-04T08:30:00.000Z",
+    "updatedAt": "2026-12-04T08:30:00.000Z"
+  }
+]
